@@ -122,7 +122,18 @@
 <definition>
     <statement>
         <p>
-           The Dirac Delta function, denoted by <m>\delta_a(t)</m>, is a mathematical function that is zero everywhere except at <m>t=a</m>, where it is infinitely large in such a way that its integral over the entire real line is equal to one. It is often used to model an idealized impulse or point source in various fields of science and engineering. 
+           The Dirac Delta function, denoted by <m>\delta_a(t)</m>, is a mathematical function that is zero everywhere except at <m>t=a</m>, where it is infinitely large in such a way that its integral over the entire real line is equal to one. That is,
+            <md>
+                \int_{-a-\epsilon}^{-a+\epsilon} \delta_a(t) dt = 1
+            </md>
+            and hence
+            <md>
+                 \int_{-a-\epsilon}^{-a+\epsilon} \delta_a(t) \cdot f(t) dt = f(a)
+            </md>
+            
+        </p>
+        <p>
+           It is often used to model an idealized impulse or point source in various fields of science and engineering. 
         </p>
     </statement>
 </definition>
@@ -146,7 +157,7 @@
             </md>
             Since the Dirac Delta function is zero everywhere except at <m>t=a</m>, we can evaluate the integral as follows:
             <md>
-                \mathscr{L}\{\delta_a(t)\} = \int_{0}^{\infty} \delta_a(t) e^{-st} dt = e^{-as}
+                \mathscr{L}\{\delta_a(t)\} = \int_{0}^{\infty} \delta_a(t) e^{-st} dt = \int_{-a-\epsilon}^{-a+\epsilon} \delta_a(t) \cdot e^{-st} dt=e^{-as}
             </md>
             Therefore, we have shown that the Laplace transform of the Dirac Delta function is indeed <m>e^{-as}</m>.       
         </p>
