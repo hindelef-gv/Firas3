@@ -1,0 +1,168 @@
+<worksheet>
+    <title>Euler's Method</title>
+
+    <objectives>
+        <ul>
+            <li>Runge-Kutta Method for solving first-order differential equations</li>
+            
+        </ul>
+    </objectives>
+<introduction>
+    <p>
+        Earlier in the semester we learned how Euler's Method could be used to
+                approximate the solution of a first-order differential equation or system of
+                differential equations.
+                Recall that we started with a first-order initial value problem,
+                <m>\displaystyle \frac{dy}{dt}=f(t,y), \mbox{ with }y(0)=y_{0}</m> and
+                constructed the recursive formula
+                <md>
+                    y_{k+1}=y_{k} + h f(t_{k},y_{k}) \quad \mbox{where $k=0,1,\ldots.$}
+                </md>
+                In this formula, <m>h</m> represents a step size and <m>f(t,y)</m> represents a
+                                slope.
+                                We can rephrase this by stating that the
+                                <q>
+                                    new <m>y</m> is the old <m>y</m> plus the product of the step size and the
+                                    slope.
+                                </q>
+    </p>
+
+    <p>
+            The Runge-Kutta method is a significant improvement of Euler's method in
+            terms of accuracy.
+            However, it is a bit more complicated insofar as each iteration involves
+            computing four slopes.
+            Figure 7.10 on page 657 illustrates the process.
+            In the summary below, we'll assume <m>y_{k}</m> is known and that we wish to
+            estimate <m>y_{k+1}</m>.
+            We'll also let <m>I_{k}=[t_{k},t_{k+1}]=[t_{k},t_{k}+h]</m>, where <m>h</m>
+            denotes the step size.
+        </p>
+        <p>
+                    <ol>
+                        <li>
+                            <p>
+                                We first compute
+                                <md>
+                                     m_{k}=f(t_{k},y_{k})
+                                </md>
+                                which is the slope estimate, <m>  \frac{dy}{dt}</m>, at
+                                <m>(t_{k},y_{k})</m>.
+                            </p>
+                        </li>
+        
+                        <li>
+                            <p>
+                                Next, we compute
+                                <md>
+                                      n_{k}=f\left(t_{k}+h/2,y_{k}+h/2\cdot m_{k}\right).
+                                </md>
+                                Notice how we are applying Euler's method to estimate <m>y</m>
+                                at the midpoint of <m>I_{k}</m> and then utilizing the result to
+                                estimate a new slope, <m>  \frac{dy}{dt}</m>, which we label
+                                <m>n_{k}</m>.
+                            </p>
+                        </li>
+        
+                        <li>
+                            <p>
+                                We repeat the process by computing the slope
+                                <md>
+                                      q_{k}=f\left(t_{k}+h/2,y_{k}+h/2\cdot n_{k}\right).
+                                </md>
+                                In this case we are applying Euler's method to estimate <m>y</m>
+                                at the midpoint of <m>I_{k}</m>, but now using the slope
+                                <m>n_{k}</m> obtained from in previous step instead.
+                                This different estimate of <m>y</m> is then used to estimate a
+                                different slope, <m>  \frac{dy}{dt}</m>, which we label
+                                <m>q_{k}</m>.
+                            </p>
+                        </li>
+        
+                        <li>
+                            <p>
+                                We compute
+                                <md>
+                                     p_{k}=f\left(t_{k}+h,y_{k}+h\cdot q_{k}\right).
+                                </md>
+                                This estimates the slope, <m> \frac{dy}{dt}</m>, at the
+                                right-hand endpoint of <m>I_{k}</m>, but does so based upon the
+                                slope, <m>q_{k}</m>.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+
+            <p>
+                                The value of <m>y_{k+1}</m> then calculated using a weighted average of the
+                                preceding four slopes, with the second and third weighted twice as much as
+                                the first and the fourth.
+                                More precisely,
+                            </p>
+            
+                            <p>
+                                <md>
+                                    y_{k+1}=y_{k} + h \left(\frac{m_{k}+2n_{k}+2q_{k}+p_{k}}{6}\right) \quad \mbox{where $k=0,1,\ldots.$}
+                                </md>
+                            </p>  
+
+                            <p>
+                                                              We call this a <alert>Fourth-Order</alert> implementation of the Runge-Kutta
+                                                              method, as <m>y_{k+1}</m> is computed using four different slopes.
+                                                              Similar processes involving weighted averages of more than four slopes lead
+                                                              to higher-order processes, e.g.
+                                                              the Sixth-Order Runge-Kutta, etc.
+                                                              All are much more numerically accurate than Euler's Method.
+                                                              Using a spreadsheet software, we can plot the points <m>(t_{k},y_{k})</m>
+                                                              and generate a graph of the solution.
+                                                          </p>  
+                                                          <p>
+                                                                                                                        Our spreadsheet headers will be
+                                                                                                                    </p>
+        
+                                                                                                                        <tabular top="minor" left="minor">
+                                                                                                                            <col halign="center" right="minor"/>
+                                                                                                                            <col halign="center" right="minor"/>
+                                                                                                                            <col halign="center" right="minor"/>
+                                                                                                                            <col halign="center" right="minor"/>
+                                                                                                                            <col halign="center" right="minor"/>
+                                                                                                                            <col halign="center" right="minor"/>
+                                                                                                                            <row bottom="minor">
+                                                                                                                                <cell><m>t_{k}</m></cell>
+                                                                                                                                <cell><m>y_{k}</m></cell>
+                                                                                                                                <cell><m>m_{k}</m></cell>
+                                                                                                                                <cell><m>n_{k}</m></cell>
+                                                                                                                                <cell><m>q_{k}</m></cell>
+                                                                                                                                <cell><m>p_{k}</m></cell>
+                                                                                                                            </row>
+                                                                                                                        </tabular>
+                                                                                                                  
+</introduction>
+<example>
+    <introduction>
+        <p>
+            <p>
+                            For the Initial Value Problem
+                            <md>
+                                \frac{dy}{dt}+2y=2-e^{-4t}\quad\quad\quad y(0)=1
+                            </md>
+                            Use Runge-Kutta method with <m>\Delta t=0.1</m> to find approximate values of
+                            the solution at <m>t=0.1, 0.2,\ldots,1</m>.
+                            Compare them to the exact values of the solution at these points.
+                        </p>
+            
+                        <p>
+                            Check that the exact solution is given by the equation
+                            <md>
+                                y(t)=1+\frac{1}{2}e^{-4t}-\frac{1}{2}e^{-2t}
+                            </md>
+                        </p>
+        </p>
+    </introduction>
+</example>
+<exercise>
+    <p>
+        Repeat the previous example only this time give the approximations at <m>t=1</m> using <m>\Delta t=0.01</m>.
+    </p>
+</exercise>
+    </worksheet>
