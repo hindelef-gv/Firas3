@@ -136,7 +136,9 @@
             </md>
         </p>
     </statement>
-    <proof>
+    
+</theorem>
+<proof>
         <p>
             To prove this, we can use the definition of the Laplace transform:
             <md>
@@ -149,7 +151,6 @@
             Therefore, we have shown that the Laplace transform of the Dirac Delta function is indeed <m>e^{-as}</m>.       
         </p>
     </proof>
-</theorem>
 <exercise>
     <introduction>
         <p>
