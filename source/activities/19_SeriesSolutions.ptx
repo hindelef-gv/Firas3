@@ -1,0 +1,180 @@
+<worksheet>
+    <title>
+         Series Solutions of Differential Equations 
+    </title>
+
+    <objectives>
+        <ul>
+            
+            <li>
+                <p>
+                    Using infinite series to solve differential equations.
+                </p>
+            </li>
+
+   
+        </ul>
+    </objectives>
+<introduction>
+    <p>
+        Recall that a differentiable function <m>f(x)</m> can be expressed as a Taylor series centered at <m>x=x_0</m> as follows:
+        <md>
+            f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(x_0)}{n!} (x-x_0)^n
+        </md>
+        Some of the most important functions in mathematics can be expressed as Taylor series. For example, 
+        <md>
+            e^x = \sum_{n=0}^{\infty} \frac{x^n}{n!}=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots
+        </md>
+<md>
+    \sin(x)=\sum_{n=0}^\infty (-1)^n\frac{x^{2n+1}}{(2n+1)!}=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots
+</md>
+<md>
+    \cos(x)=\sum_{n=0}^\infty (-1)^n\frac{x^{2n}}{(2n)!}=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\frac{x^6}{6!}+\cdots
+</md>
+    </p><p>
+    Sometimes we are not able to find an explicit solution to a differential equation, but we can represent the solution <m>y(t)</m> in the form of an infinite series. In this activity, we will explore how to use infinite series to solve differential equations.</p>
+<p>
+    That is, we will assume that the solution <m>y(t)</m> can be expressed as a power series of the form
+    <md>
+        y(t) = \sum_{n=0}^{\infty} a_n t^n = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + \cdots
+    </md>
+Our goal is to determine the coefficients <m>a_n</m> in the series representation of the solution.
+</p>
+</introduction>
+<example>
+    <introduction>
+        <p>
+            Use the method of series solutions to solve the following differential equation:
+            <md>    
+                y'' + y = 0
+            </md>
+        </p>
+    </introduction>
+    <solution>
+        <p>
+            Notice that we know from before that the solution to this differential equation is <m>\displaystyle{y(t) = c_1 \cos(t) + c_2 \sin(t)}</m>. However, we will now solve this differential equation using the method of series solutions.
+                We will assume that the solution <m>y(t)</m> can be expressed as a power series of the form
+                <md>
+                    y(t) = \sum_{n=0}^{\infty} a_n t^n = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + \cdots
+                </md>   
+                Next we will compute the first and second derivatives of <m>y(t)</m>:
+                <md>
+                    y'(t) = \sum_{n=1}^{\infty} n a_n t^{n-1} = a_1 + 2 a_2 t + 3 a_3 t^2 + \cdots
+                </md>
+                <md>
+                    y''(t) = \sum_{n=2}^{\infty} n (n-1) a_n t^{n-2} = 2 a_2 + 6 a_3 t + 12 a_4 t^2 + \cdots    </md>
+                Now we will substitute the series representations of <m>y(t)</m> and <m>y''(t)</m> into the differential equation <m>y'' + y = 0</m>:
+                <md>
+                    \sum_{n=2}^{\infty} n (n-1) a_n t^{n-2} + \sum_{n=0}^{\infty} a_n t^n = 0
+                </md>
+                Next we will reindex the first sum so that it is in terms of <m>t^n</m>:
+                <md>
+                    \sum_{n=0}^{\infty} (n+2)(n+1) a_{n+2} t^n + \sum_{n=0}^{\infty} a_n t^n = 0
+                </md>
+                Now we can combine the two sums into a single sum:
+                <md>
+                    \sum_{n=0}^{\infty} \left[ (n+2)(n+1) a_{n+2} + a_n \right] t^n
+                </md>
+                Since the sum is equal to zero for all <m>t</m>, we can conclude that the coefficients of each power of <m>t</m> must be equal to zero. This gives us the following recurrence relation for the coefficients <m>a_n</m>:
+                <md>
+                    (n+2)(n+1) a_{n+2} + a_n = 0 \implies a_{n+2} = \frac{-1}{(n+2)(n+1)}a_n
+                </md>
+                We can now use this recurrence relation to compute the coefficients <m>a_n</m> in terms of <m>a_0</m> and <m>a_1</m>:
+                <md>
+                    a_2 = \frac{-1}{2(1)}a_0 = -\frac{1}{2}a_0
+                </md>
+                <md>
+                    a_3 = \frac{-1}{3(2)}a_1 = -\frac{1}{6}a_1
+                </md>
+                <md>
+                    a_4 = \frac{-1}{4(3)}a_2 = \frac{1}{24}a_0
+                </md>
+                <md>
+                    a_5 = \frac{-1}{5(4)}a_3 = \frac{1}{120}a_1
+                </md>
+                Continuing in this manner, we can compute the coefficients <m>a_n</m> for all <m>n</m>. We can then express the solution <m>y(t)</m> as a power series:
+                <md>
+                    y(t) = a_0 \left( 1 - \frac{t^2}{2!} + \frac{t^4}{4!} - \frac{t^6}{6!} + \cdots \right) + a_1 \left( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \frac{t^7}{7!} + \cdots \right)
+                </md>
+                Notice that the first series is the Taylor series for <m>\cos(t)</m> and the second series is the Taylor series for <m>\sin(t)</m>. Therefore, we can express the solution <m>y(t)</m> as
+                <md>
+                    y(t) = a_0 \cos(t) + a_1 \sin(t)
+                </md>   
+        </p>    
+
+    </solution>
+</example>
+<example>
+    <introduction>
+        <p>
+            Use the method of series solutions to solve the following differential equation:
+            <md>    
+                y'' - x y = 0
+            </md>
+        </p>
+    </introduction>
+    <solution>
+        <p>
+            We will assume that the solution <m>y(t)</m> can be expressed as a power series of the form
+                <md>
+                    y(t) = \sum_{n=0}^{\infty} a_n t^n = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + \cdots
+                </md>   
+                Next we will compute the first and second derivatives of <m>y(t)</m>:
+                <md>
+                    y'(t) = \sum_{n=1}^{\infty} n a_n t^{n-1} = a_1 + 2 a_2 t + 3 a_3 t^2 + \cdots
+                </md>
+                <md>
+                    y''(t) = \sum_{n=2}^{\infty} n (n-1) a_n t^{n-2} = 2 a_2 + 6 a_3 t + 12 a_4 t^2 + \cdots    </md>
+                Now we will substitute the series representations of <m>y(t)</m> and <m>y''(t)</m> into the differential equation <m>y'' -x y = 0</m>:
+                <md>
+                    \sum_{n=2}^{\infty} n (n-1) a_n t^{n-2} - x \sum_{n=0}^{\infty} a_n t^n = 0
+                </md>
+                Next we will reindex the first sum so that it is in terms of <m>t^n</m>:
+                <md>
+                    \sum_{n=0}^{\infty} (n+2)(n+1) a_{n+2} t^n - x \sum_{n=0}^{\infty} a_n t^n = 0
+                </md>
+                Now we can combine the two sums into a single sum:
+                <md>
+                    \sum_{n=0}^{\infty} \left[ (n+2)(n+1) a_{n+2} - a_{n-1} \right] t^n
+                </md>
+                Since the sum is equal to zero for all <m>t</m>, we can conclude that the coefficients of each power of <m>t</m> must be equal to zero. This gives us the following recurrence relation for the coefficients <m>a_n</m>:
+                <md>
+                    (n+2)(n+1) a_{n+2} - a_{n-1} = 0 \implies a_{n+2} = \frac{1}{(n+2)(n+1)}a_{n-1}
+                </md>
+                We can now use this recurrence relation to compute the coefficients <m>a_n</m> in terms of <m>a_0</m> and <m>a_1</m>:
+                <md>
+                    a_2 = \frac{1}{2(1)}a_{1}
+                </md>
+                <md>
+                    a_3 = \frac{1}{3(2)}a_{0} = \frac{1}{6}a_0
+                </md>
+                <md>
+                    a_4 = \frac{1}{4(3)}a_{1} = \frac{1}{12}a_1
+                </md>
+                <md>
+                    a_5 = \frac{1}{5(4)}a_{2} = \frac{1}{20}a_2
+                </md>
+                Continuing in this manner, we can compute the coefficients <m>a_n</m> for all <m>n</m>. We can then express the solution <m>y(t)</m> as a power series:
+                <md>
+                    y(t) = a_0 \left( 1 + \frac{t^3}{3!} + \frac{t^6}{6!} + \frac{t^9}{9!} + \cdots \right) + a_1 \left( t + \frac{t^4}{4!} + \frac{t^7}{7!} + \frac{t^{10}}{10!} + \cdots \right)
+                </md>
+        </p>
+        </solution>
+   </example>
+
+   <exercise>
+    <introduction>
+        <p>
+            Use the method of series solutions to solve the following differential equation:
+            <md>    
+                (x^2+1)y'' - 4x y'+6y = 0
+            </md>
+        </p>
+    </introduction>
+    <solution>
+        <p>
+            <video xml:id="yt-example" youtube="kN9JnE2QyYA"/>
+        </p>
+    </solution>
+   </exercise>
+    </worksheet>

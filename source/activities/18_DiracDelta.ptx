@@ -264,11 +264,11 @@
                 </md>
                 For the first term, we use the time-shift property:
                 <md>
-                    \mathscr{L}^{-1}\left\{\frac{-2e^{-2s}}{s^2 + 2s + 2}\right\} = -2e^{-2}e^{-(t-2)}\sin(t-2)u_2(t)
+                    \mathscr{L}^{-1}\left\{\frac{-2e^{-2s}}{s^2 + 2s + 2}\right\} = -2e^{-(t-2)}\sin(t-2)u_2(t)
                 </md>
                 Therefore, the solution is:
                 <md>
-                    y(t) = -2e^{-2}e^{-(t-2)}\sin(t-2)u_2(t) + 2e^{-t}\cos(t) + 2e^{-t}\sin(t)
+                    y(t) = -2e^{-(t-2)}\sin(t-2)u_2(t) + 2e^{-t}\cos(t) + 2e^{-t}\sin(t)
                 </md>
             </p>
         </solution>
