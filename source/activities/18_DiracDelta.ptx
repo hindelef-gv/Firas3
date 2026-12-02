@@ -293,7 +293,9 @@
     <task>
         <statement>
             <p>
-                <m>\displaystyle{\mathscr{L}^{-1}\left\{ \frac{3s+5}{s^4+6s^2+9}\right\}}</m>
+                <m>\displaystyle{\mathscr{L}^{-1}\left\{ \frac{s+1}{ \left(  \left( s-1 \right) ^{2}+9 \right)  \left(  \left( s+2
+ \right) ^{2}+25 \right)
+}\right\}}</m>
             </p>
         </statement>
     </task>
