@@ -1,0 +1,102 @@
+<worksheet>
+    <title>
+        Convolution and the Laplace Transform
+    </title>
+
+    <objectives>
+        <ul>
+            
+            <li>
+                <p>
+                    Using the convolution theorem to compute the Laplace transform of a convolution.
+                </p>
+            </li>
+   
+        </ul>
+    </objectives>
+<introduction>
+<definition>
+    <statement>
+        <p>
+           The convolution of two functions <m>f(t)</m> and <m>g(t)</m> is defined as
+        <md>
+            (f*g)(t) = \int_{0}^{t} f(\tau) g(t-\tau) d\tau
+        </md> 
+        </p>
+    </statement>
+</definition>
+<theorem>
+    <statement>
+        <p>
+           The convolution theorem states that the Laplace transform of a convolution is equal to the product of the Laplace transforms of the individual functions. That is,
+        <md>
+            \mathscr{L}\{(f*g)(t)\} = \mathscr{L}\{f(t)\} \cdot \mathscr{L}\{g(t)\}
+        </md> 
+        </p>
+    </statement>
+</theorem>
+
+
+</introduction>
+<example>
+    <introduction>
+        <p>
+            Use the convolution theorem to compute the Laplace transform of the convolution of the following two functions:
+            <md>    
+                f(t) = e^{-t} \quad \text{and} \quad g(t) = \sin(t)
+            </md>
+        </p>
+    </introduction>
+    <solution>
+        <p>
+            First, we will compute the Laplace transforms of the individual functions:
+            <md>
+                \mathscr{L}\{f(t)\} = \mathscr{L}\{e^{-t}\} = \frac{1}{s+1}
+            </md>
+            and
+            <md>
+                \mathscr{L}\{g(t)\} = \mathscr{L}\{\sin(t)\} = \frac{1}{s^2 + 1}
+            </md>
+            Next, we will use the convolution theorem to compute the Laplace transform of the convolution:
+            <md>
+                \mathscr{L}\{(f*g)(t)\} = \mathscr{L}\{f(t)\} \cdot \mathscr{L}\{g(t)\} = \frac{1}{s+1} \cdot \frac{1}{s^2 + 1}
+            </md>
+        </p>
+    </solution>
+</example>
+<example>
+    <introduction>
+        <p>
+            Find the laplace inverse of the following function using the convolution theorem:
+
+            <md>    
+               \mathscr{L}^{-1}\left\{\frac{s}{(s^2+4)^2}\right\}    
+            </md>
+        </p>
+    </introduction>
+    <solution>
+        <p>
+            First, we will factor the denominator of the function:
+            <md>
+                \frac{s}{(s^2+4)^2} = \frac{s}{s^2+4} \cdot \frac{1}{s^2+4}
+            </md>
+            Next, we will compute the Laplace inverses of the individual functions:
+            <md>
+                \mathscr{L}^{-1}\left\{\frac{s}{s^2+4}\right\} = \cos(2t)
+            </md>
+            and
+            <md>
+                \mathscr{L}^{-1}\left\{\frac{1}{s^2+4}\right\} = \frac{1}{2}\sin(2t)
+            </md>
+            Finally, we will use the convolution theorem to compute the Laplace inverse of the original function:
+            <md>
+                \mathscr{L}^{-1}\left\{\frac{s}{(s^2+4)^2}\right\} = (\cos(2t) * \frac{1}{2}\sin(2t))  = \int_{0}^{t} \cos(2\tau) \cdot \frac{1}{2}\sin(2(t-\tau)) d\tau
+            </md>
+        </p>
+        <p>
+            This integral can be evaluated using integration by parts or you can use wolfram alpha.
+        </p>
+    </solution>
+    
+</example>
+    </worksheet>
