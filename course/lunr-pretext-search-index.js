@@ -1410,8 +1410,8 @@ var ptx_lunr_docs = [
   "url": "activities-22.html",
   "type": "Worksheet",
   "number": "",
-  "title": "Series Solutions of Differential Equations",
-  "body": " Series Solutions of Differential Equations     Using infinite series to solve differential equations.      Recall that a differentiable function can be expressed as a Taylor series centered at as follows: Some of the most important functions in mathematics can be expressed as Taylor series. For example,    Sometimes we are not able to find an explicit solution to a differential equation, but we can represent the solution in the form of an infinite series. In this activity, we will explore how to use infinite series to solve differential equations.  That is, we will assume that the solution can be expressed as a power series of the form Our goal is to determine the coefficients in the series representation of the solution.     Use the method of series solutions to solve the following differential equation:     Notice that we know from before that the solution to this differential equation is . However, we will now solve this differential equation using the method of series solutions. We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series: Notice that the first series is the Taylor series for and the second series is the Taylor series for . Therefore, we can express the solution as       Use the method of series solutions to solve the following differential equation:     We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series:       Use the method of series solutions to solve the following differential equation:          "
+  "title": "Convolution and the Laplace Transform",
+  "body": " Convolution and the Laplace Transform     Using the convolution theorem to compute the Laplace transform of a convolution.        The convolution of two functions and is defined as       The convolution theorem states that the Laplace transform of a convolution is equal to the product of the Laplace transforms of the individual functions. That is,        Use the convolution theorem to compute the Laplace transform of the convolution of the following two functions:     First, we will compute the Laplace transforms of the individual functions: and Next, we will use the convolution theorem to compute the Laplace transform of the convolution:       Find the laplace inverse of the following function using the convolution theorem:     First, we will factor the denominator of the function: Next, we will compute the Laplace inverses of the individual functions: and Finally, we will use the convolution theorem to compute the Laplace inverse of the original function:   This integral can be evaluated using integration by parts or you can use wolfram alpha.    "
 },
 {
   "id": "activities-22-2",
@@ -1420,30 +1420,84 @@ var ptx_lunr_docs = [
   "type": "Objectives",
   "number": "",
   "title": "",
-  "body": "   Using infinite series to solve differential equations.    "
+  "body": "   Using the convolution theorem to compute the Laplace transform of a convolution.    "
+},
+{
+  "id": "activities-22-3-1",
+  "level": "2",
+  "url": "activities-22.html#activities-22-3-1",
+  "type": "Definition",
+  "number": "70",
+  "title": "",
+  "body": "  The convolution of two functions and is defined as    "
+},
+{
+  "id": "activities-22-3-2",
+  "level": "2",
+  "url": "activities-22.html#activities-22-3-2",
+  "type": "Theorem",
+  "number": "71",
+  "title": "",
+  "body": "  The convolution theorem states that the Laplace transform of a convolution is equal to the product of the Laplace transforms of the individual functions. That is,    "
 },
 {
   "id": "activities-22-4",
   "level": "2",
   "url": "activities-22.html#activities-22-4",
   "type": "Example",
-  "number": "70",
+  "number": "72",
   "title": "",
-  "body": "  Use the method of series solutions to solve the following differential equation:     Notice that we know from before that the solution to this differential equation is . However, we will now solve this differential equation using the method of series solutions. We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series: Notice that the first series is the Taylor series for and the second series is the Taylor series for . Therefore, we can express the solution as    "
+  "body": "  Use the convolution theorem to compute the Laplace transform of the convolution of the following two functions:     First, we will compute the Laplace transforms of the individual functions: and Next, we will use the convolution theorem to compute the Laplace transform of the convolution:    "
 },
 {
   "id": "activities-22-5",
   "level": "2",
   "url": "activities-22.html#activities-22-5",
   "type": "Example",
-  "number": "71",
+  "number": "73",
+  "title": "",
+  "body": "  Find the laplace inverse of the following function using the convolution theorem:     First, we will factor the denominator of the function: Next, we will compute the Laplace inverses of the individual functions: and Finally, we will use the convolution theorem to compute the Laplace inverse of the original function:   This integral can be evaluated using integration by parts or you can use wolfram alpha.   "
+},
+{
+  "id": "activities-23",
+  "level": "1",
+  "url": "activities-23.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Series Solutions of Differential Equations",
+  "body": " Series Solutions of Differential Equations     Using infinite series to solve differential equations.      Recall that a differentiable function can be expressed as a Taylor series centered at as follows: Some of the most important functions in mathematics can be expressed as Taylor series. For example,    Sometimes we are not able to find an explicit solution to a differential equation, but we can represent the solution in the form of an infinite series. In this activity, we will explore how to use infinite series to solve differential equations.  That is, we will assume that the solution can be expressed as a power series of the form Our goal is to determine the coefficients in the series representation of the solution.     Use the method of series solutions to solve the following differential equation:     Notice that we know from before that the solution to this differential equation is . However, we will now solve this differential equation using the method of series solutions. We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series: Notice that the first series is the Taylor series for and the second series is the Taylor series for . Therefore, we can express the solution as       Use the method of series solutions to solve the following differential equation:     We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series:       Use the method of series solutions to solve the following differential equation:          "
+},
+{
+  "id": "activities-23-2",
+  "level": "2",
+  "url": "activities-23.html#activities-23-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Using infinite series to solve differential equations.    "
+},
+{
+  "id": "activities-23-4",
+  "level": "2",
+  "url": "activities-23.html#activities-23-4",
+  "type": "Example",
+  "number": "74",
+  "title": "",
+  "body": "  Use the method of series solutions to solve the following differential equation:     Notice that we know from before that the solution to this differential equation is . However, we will now solve this differential equation using the method of series solutions. We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series: Notice that the first series is the Taylor series for and the second series is the Taylor series for . Therefore, we can express the solution as    "
+},
+{
+  "id": "activities-23-5",
+  "level": "2",
+  "url": "activities-23.html#activities-23-5",
+  "type": "Example",
+  "number": "75",
   "title": "",
   "body": "  Use the method of series solutions to solve the following differential equation:     We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series:    "
 },
 {
-  "id": "activities-22-6",
+  "id": "activities-23-6",
   "level": "2",
-  "url": "activities-22.html#activities-22-6",
+  "url": "activities-23.html#activities-23-6",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
