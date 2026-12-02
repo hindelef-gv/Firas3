@@ -1405,6 +1405,51 @@ var ptx_lunr_docs = [
   "body": "  Find Laplace inverse for the following functions.                               "
 },
 {
+  "id": "activities-22",
+  "level": "1",
+  "url": "activities-22.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Series Solutions of Differential Equations",
+  "body": " Series Solutions of Differential Equations     Using infinite series to solve differential equations.      Recall that a differentiable function can be expressed as a Taylor series centered at as follows: Some of the most important functions in mathematics can be expressed as Taylor series. For example,    Sometimes we are not able to find an explicit solution to a differential equation, but we can represent the solution in the form of an infinite series. In this activity, we will explore how to use infinite series to solve differential equations.  That is, we will assume that the solution can be expressed as a power series of the form Our goal is to determine the coefficients in the series representation of the solution.     Use the method of series solutions to solve the following differential equation:     Notice that we know from before that the solution to this differential equation is . However, we will now solve this differential equation using the method of series solutions. We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series: Notice that the first series is the Taylor series for and the second series is the Taylor series for . Therefore, we can express the solution as       Use the method of series solutions to solve the following differential equation:     We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series:       Use the method of series solutions to solve the following differential equation:          "
+},
+{
+  "id": "activities-22-2",
+  "level": "2",
+  "url": "activities-22.html#activities-22-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Using infinite series to solve differential equations.    "
+},
+{
+  "id": "activities-22-4",
+  "level": "2",
+  "url": "activities-22.html#activities-22-4",
+  "type": "Example",
+  "number": "70",
+  "title": "",
+  "body": "  Use the method of series solutions to solve the following differential equation:     Notice that we know from before that the solution to this differential equation is . However, we will now solve this differential equation using the method of series solutions. We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series: Notice that the first series is the Taylor series for and the second series is the Taylor series for . Therefore, we can express the solution as    "
+},
+{
+  "id": "activities-22-5",
+  "level": "2",
+  "url": "activities-22.html#activities-22-5",
+  "type": "Example",
+  "number": "71",
+  "title": "",
+  "body": "  Use the method of series solutions to solve the following differential equation:     We will assume that the solution can be expressed as a power series of the form Next we will compute the first and second derivatives of :  Now we will substitute the series representations of and into the differential equation : Next we will reindex the first sum so that it is in terms of : Now we can combine the two sums into a single sum: Since the sum is equal to zero for all , we can conclude that the coefficients of each power of must be equal to zero. This gives us the following recurrence relation for the coefficients : We can now use this recurrence relation to compute the coefficients in terms of and :    Continuing in this manner, we can compute the coefficients for all . We can then express the solution as a power series:    "
+},
+{
+  "id": "activities-22-6",
+  "level": "2",
+  "url": "activities-22.html#activities-22-6",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Use the method of series solutions to solve the following differential equation:         "
+},
+{
   "id": "projects-2",
   "level": "1",
   "url": "projects-2.html",
