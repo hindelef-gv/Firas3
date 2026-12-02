@@ -1504,6 +1504,42 @@ var ptx_lunr_docs = [
   "body": "  Use the method of series solutions to solve the following differential equation:         "
 },
 {
+  "id": "activities-24",
+  "level": "1",
+  "url": "activities-24.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Euler’s Method",
+  "body": " Euler's Method    Runge-Kutta Method for solving first-order differential equations     Earlier in the semester we learned how Euler's Method could be used to approximate the solution of a first-order differential equation or system of differential equations. Recall that we started with a first-order initial value problem, and constructed the recursive formula In this formula, represents a step size and represents a slope. We can rephrase this by stating that the new is the old plus the product of the step size and the slope.   The Runge-Kutta method is a significant improvement of Euler's method in terms of accuracy. However, it is a bit more complicated insofar as each iteration involves computing four slopes. Figure 7.10 on page 657 illustrates the process. In the summary below, we'll assume is known and that we wish to estimate . We'll also let , where denotes the step size.     We first compute which is the slope estimate, , at .    Next, we compute Notice how we are applying Euler's method to estimate at the midpoint of and then utilizing the result to estimate a new slope, , which we label .    We repeat the process by computing the slope In this case we are applying Euler's method to estimate at the midpoint of , but now using the slope obtained from in previous step instead. This different estimate of is then used to estimate a different slope, , which we label .    We compute This estimates the slope, , at the right-hand endpoint of , but does so based upon the slope, .     The value of then calculated using a weighted average of the preceding four slopes, with the second and third weighted twice as much as the first and the fourth. More precisely,     We call this a Fourth-Order implementation of the Runge-Kutta method, as is computed using four different slopes. Similar processes involving weighted averages of more than four slopes lead to higher-order processes, e.g. the Sixth-Order Runge-Kutta, etc. All are much more numerically accurate than Euler's Method. Using a spreadsheet software, we can plot the points and generate a graph of the solution.  Our spreadsheet headers will be                      For the Initial Value Problem Use Runge-Kutta method with to find approximate values of the solution at . Compare them to the exact values of the solution at these points.  Check that the exact solution is given by the equation       Repeat the previous example only this time give the approximations at using .   "
+},
+{
+  "id": "activities-24-2",
+  "level": "2",
+  "url": "activities-24.html#activities-24-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "  Runge-Kutta Method for solving first-order differential equations   "
+},
+{
+  "id": "activities-24-4",
+  "level": "2",
+  "url": "activities-24.html#activities-24-4",
+  "type": "Example",
+  "number": "76",
+  "title": "",
+  "body": "   For the Initial Value Problem Use Runge-Kutta method with to find approximate values of the solution at . Compare them to the exact values of the solution at these points.  Check that the exact solution is given by the equation     "
+},
+{
+  "id": "activities-24-5",
+  "level": "2",
+  "url": "activities-24.html#activities-24-5",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": " Repeat the previous example only this time give the approximations at using .  "
+},
+{
   "id": "projects-2",
   "level": "1",
   "url": "projects-2.html",
