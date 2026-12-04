@@ -1,0 +1,537 @@
+<worksheet xml:id="final">
+     <title>Final Checkpoint</title>
+      
+<introduction>
+    <p>
+      Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use WolfRamAlpha for calculating eigenvalues and eigenvectors, evaluating integrals, solving system of linear equations, and solving differential equations, performing partial fraction decomposition. You may not use AI to solve any of the problems in their entirety.  You may not use any other people for help
+    </p>
+</introduction>
+
+<ul>
+<li>[LT1] Slope fields analysis</li>
+            <li>[LT2] Applications of differential equations</li>
+            <li>[LT3] Separable equations </li>
+            <li>[LT4] Integrating factor </li>
+            <li>[LT5] Exact Equations </li>
+            <li>[LT6] Euler's method</li>
+            <li>[LT7] Modeling first order systems.</li>
+            <li>[LT8] Phase portrait for linear systems with real eigenvalues.</li>
+            <li>[LT9] Phase portrait for linear systems with complex eigenvalues.</li>
+            <li>[LT10] Second order homogeneous differential equations</li>
+              <li>[LT11] Second order non homogeneous differential equations</li>
+                <li> [LT12] Solving IVP with the Laplace transform.
+                </li>
+                <li>
+                [LT13] Laplace transform of discontinuities functions.
+                </li>
+                <li>
+                  [LT14] Laplace transforms for sin\cos functions.
+                </li>
+                <li>
+                  [LT15] Using Shifting Theorems.
+                </li>
+                <li>
+                  [LT16] Laplace transform for delta function.
+                </li>
+                <li>
+                  [LT17] Series Solution.
+                </li>
+<li>
+  [LT18] The Runge-Kutta Method.
+</li>
+              
+  </ul>
+
+    [LT1]
+    <exercise>
+        <introduction>
+            <p>
+                [LT1] Consider the population model
+                                <md>
+                                    \frac{dP}{dt}=-0.3\left(1-\frac{P}{120}\right)\left(\frac{P}{30}-1\right)P,
+                                </md>
+                                where <m>P(t)</m> is the population at time <m>t</m>.
+            </p>
+        </introduction>
+        <task>
+        <statement>
+            <p>
+               For which values of <m>P</m> is the population in equilibrium? 
+            </p>
+        </statement>
+    </task>
+    <task >
+        <statement >
+            <p>
+                For which values of <m>P</m> is the population increasing and decreasing?
+                                Explain your answer in one sentence.
+            </p>
+        </statement>
+    </task>
+    <task >
+        <statement >
+            <p>
+               For which values of <m>P</m> is the population graph concave upwards and
+                               downwards?
+                               Explain your answer in one sentence. Show your second derivative analysis. 
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Sketch the rate vs solution curve, showing the equilibrium solutions and <m>y-</m>values where inflection points can occur. Roughly sketch a possible graph of a solution <m>P(t)</m>  where <m>P(0)</m> is in <alert>each</alert> region of you specified in the previous parts .
+            </p> 
+        </statement>
+    </task>
+    </exercise>
+[LT2]
+<exercise>
+    <introduction>
+        <p>
+            [LT2] A 1500 gallon tank initially contains 600 gallons of water with 5 lbs of salt
+                        dissolved in it.
+                        Water enters the tank at a rate of 9 gal/hr and the water entering the tank has
+                        a salt concentration of <m>\displaystyle{\frac{1}{5}\left(1+\sin(t)\right)}</m>
+                        lbs/gal.
+                        If a well mixed solution leaves the tank at a rate of 6 gal/hr, how much salt is
+                        in the tank when it overflows?
+        </p>
+    </introduction>
+    
+            <hint>
+        <p>
+            Hint: See page 32 in your textbook.
+        </p>
+    </hint>
+       
+    
+</exercise>
+
+[LT3]
+<exercise>
+    <introduction>
+       <p>[LT3] Solve the initial value problem.
+                        
+            
+                     
+                            <md>\displaystyle{\frac{dy}{dt}=8y^2x}</md>, and
+                            <m>y(1)=10</m>.</p>
+                        
+    </introduction>
+
+</exercise>
+
+[LT4]
+<exercise>
+    <introduction>
+        <p>[LT4] Solve the initial value problem.
+                        
+                            <md>\displaystyle{\frac{dy}{dt}=5t^4y+3te^{t^5}}</md>, and <m>y(0)=1</m>.
+                        
+        </p>
+    </introduction>
+</exercise>
+  
+  [LT5]
+<exercise>
+    <introduction>
+        <p>
+            [LT5] Solve the initial value problem.
+<md>
+   \displaystyle{(4xy-18x^2)+(4y+2x^2+2) \frac{dy}{dx}=0}
+</md>
+and <m>y(0)=1</m>
+        </p>
+    </introduction>
+
+</exercise>
+
+[LT6]
+  <exercise>
+    <introduction>
+        <p>
+            [LT7]
+                The spread of the disease gonorrhea in a sexually active heterosexual population
+                has been modeled with a nonlinear system of differential equations.
+                Consider a population consisting of 3000 females and 1000 males, and let
+                 <m>x(t)</m> and <m>y(t)</m> denote the number of infected females and males,
+                respectively, at time <m>t</m>, which is measured in days.
+                Let us make the following assumptions regarding the rates of change of these two
+                quantities.
+        </p>
+    
+
+    <ul>
+<li>
+    <p>
+        In the absence of infected males (i.e.
+                                <m>y=0</m>), the number of infected females decays exponentially with parameter
+                                (i.e.
+                                <q>cure rate</q>)
+                                <m>k_{1}=-\frac{1}{2}</m>.
+                                In the presence of infected males (i.e.
+                                <m>y \ne 0</m>), the rate of change of the number of infected females increases
+                                by an amount directly proportional to the product of the number of infected
+                                males and the number of uninfected females.
+                                The corresponding constant of proportionality is given by <m>k_{2}=.0004</m>.
+    </p>
+</li>
+
+<li>
+    <p>
+        In the absence of infected females (i.e.
+                               <m>x=0</m>), the number of infected males decays exponentially with parameter
+                               (i.e.
+                               <q>cure rate</q>)
+                               <m>k_{3}=-\frac{1}{4}</m>.
+                               In the presence of infected females (i.e.
+                               <m>x \ne 0</m>),, the rate of change of the number of infected males increases
+                               by an amount directly proportional to the product of the number of infected
+                               females and the number of uninfected males.
+                               The corresponding constant of proportionality is given by <m>k_{4}=.0005</m>. 
+    </p>
+</li>
+        </ul>
+    </introduction>
+
+    <task>
+        <statement>
+            <p>
+               Set up a system of nonlinear differential equations based upon the preceding
+assumptions. 
+ 
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>[LT6]
+               Assume there are currently 200 infected females and 100 infected males in the
+                               population.
+                               Use Euler's method with a step size of <m>\Delta t=.5</m> to estimate, to the
+                               nearest tenth of a person, the numbers of infected females and males after 10
+                               days. 
+                               Attach a copy of your spread sheet including a graph of the solution. 
+            </p>
+        </statement>
+    </task>
+    
+    <task>
+        <statement>
+            <p>
+                Compute the equilibrium values of the system.
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+               Assuming there are currently 200 infected females and 100 infected males in the
+                               population, what is likely to happen to the number of infected females and males
+                               as time goes on, i.e.
+                               as <m>\displaystyle{t \to \infty}</m>?
+                               Support your answer with a graph. 
+            </p>
+        </statement>
+    </task>
+  </exercise>
+
+
+  [LT8]
+<exercise>
+    <introduction>
+        <p>
+            [LT8] Consider the linear system
+                        <md>
+                            \frac{d\vec{Y}}{dt}=A\vec{Y},
+                        </md>
+                        where <m>\displaystyle \vec{Y}(t)= \begin{bmatrix}x(t) \\ y(t)\end{bmatrix}</m>
+                        and where <m>A</m> is some two by two matrix having eigenvectors
+                        <m>\displaystyle \vec{v}_{1}=\begin{bmatrix}2 \\ 1\end{bmatrix}</m> and
+                        <m>\displaystyle \vec{v}_{2}=\begin{bmatrix}1 \\ 2\end{bmatrix}</m>.
+                        The figure below illustrates the eigenvectors, <m>\vec{v}_{1}</m> and
+                        <m>\vec{v}_{2}</m>.
+                        Superimposed on this graph are phase portraits starting from two initial values,
+                        <m>\vec{Y}_{1}</m> and <m>{\vec{Y}_{2}}</m>.
+        </p>
+  <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="Q7F">
+    <diagram dimensions="(300,300)" margins="5">
+  <coordinates bbox="(-1,-1,10,10)">
+    <grid-axes xlabel="x(t)" ylabel="y(t)" />
+    <group at="line">
+    <line endpoints="((0,0), (2,1))" stroke="black" thickness="2" arrows="1" />
+     <label anchor="(1,0.9)" clear-background="no">
+      <m>\vec{v_1}</m>
+    </label>
+    </group>
+    <group at="line">
+    <line endpoints="((0,0), (1,2))" stroke="black" thickness="2" arrows="1" />
+ <label anchor="(0.35,1.7)" clear-background="no">
+      <m>\vec{v_2}</m>
+    </label>
+</group>
+    <line endpoints="((3,6), (2,4))" stroke="black" thickness="2" arrows="1" />
+    <line endpoints="((4,2), (6,3))" stroke="black" thickness="2" arrows="1" />
+
+    
+    <line endpoints="((0,0),(1,2))" stroke="black" dash="5" thickness="0.5" infinite="yes" annotate="no"/>
+    <line endpoints="((0,0),(2,1))" stroke="black" dash="5" thickness="0.5" infinite="yes" annotate="no"/>
+    
+   
+    
+   
+   
+    <label anchor="(3,5.0)" clear-background="no">
+      <m>\vec{Y_1}</m>
+    </label>
+    
+    <label anchor="(4.7,3.0)" clear-background="no">
+      <m>\vec{Y_2}</m>
+    </label>
+
+  </coordinates>
+
+  <annotations
+      text="The graph of the two eigenvector lines">
+    <annotation ref="line-v1"
+                text="The graph of the eigenvector v1 from (0,0) to (2,1)" sonify="yes">
+      <annotation ref="line-v2"
+                  text="The graph of the eigenvector v2 from (0,0) to (1,2)"
+                  sonify="yes"/>
+      </annotation>
+  </annotations>
+</diagram>
+  </prefigure>
+  <description> The graph shows the eigenvectors <m>\vec{v}_{1}</m> and <m>\vec{v}_{2}</m>  and the phase portraits starting from the initial values <m>\vec{Y}_{1}</m> and <m>\vec{Y}_{2}</m>  ."
+    
+  </description>
+</image>
+  </introduction>
+  <task>
+    <statement>
+        <p>
+            Suppose you are told that the eigenvalues of <m>A</m> are given by
+                        <m>\lambda=5</m> and <m>\lambda=-2</m>.
+                        Determine which eigenvalue corresponds to which eigenvector.
+                        Briefly explain your reasoning.
+        </p>
+    </statement>
+</task>
+
+<task>
+    <statement>
+        <p>
+          Write down the general solution <m>\vec{Y}(t)</m> of the system.
+        </p>
+    </statement>
+</task>
+
+<task>
+    <statement>
+        <p>
+           Determine the formulas for the solution functions <m>x(t)</m> and <m>y(t)</m>
+                       when the initial value is given by
+                       <m>\vec{Y}(0)=\begin{bmatrix}3 \\ 5\end{bmatrix}</m>.
+                       <!--\vspace{2.5in}-->
+                       
+                          
+        </p>
+    </statement>
+</task>
+
+<task>
+    <statement>
+        <p>
+           On the graph, sketch the phase portrait starting from the initial value
+                       <m> \vec{Y}(0)=\begin{bmatrix}3 \\ 5\end{bmatrix}</m>.
+                       Your curve should accurately convey the long-term behavior of the solution. 
+        </p>
+    </statement>
+</task>
+</exercise>
+
+<exercise>
+    <introduction>
+        <p>[LT9] For the system
+                       
+                           <md alignment="align">
+                               \frac{dx}{dt}&amp;= x+y\\
+                               \frac{dy}{dt}&amp;= -2x+3y
+                           </md>
+                      
+        </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+              Find the eigenvalues of <m>A</m> and their corresponding eigenvectors.  
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Expand the general solution <m>\vec{Y}(t)</m> in the form
+                                <md>
+                                    \vec{Y}(t)=c_{1}\mbox{Re}\vec{Y(t)}+c_{2}\mbox{Im}\vec{Y(t)}.
+                                </md>
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Find the solution with initial condition <m>\vec{Y}(0)=(1,1)</m>
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+               Plot the phase portrait <m>x(t)</m> vs <m>y(t)</m> and also plot <m>x(t)</m> and <m>y(t)</m>. Classify the type of the solution.
+ 
+            </p>
+        </statement>
+    </task>
+</exercise>
+<exercise>
+    <introduction>
+        <p>[LT10] Find the general solution for the following homogeneous equations.
+
+                       
+                      
+        </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+              <m>y^{\prime\prime}+6y^{\prime}+5y=0</m>, and <m>y(0)=1,y^{\prime}(0)=2</m>.  
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                <m>y^{\prime\prime}+6y^{\prime}+9y=0</m>, and <m>y(0)=1,y^{\prime}(0)=2</m>.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+               <m>y^{\prime\prime}+6y^{\prime}+10y=0</m>, and <m>y(0)=1,y^{\prime}(0)=2</m>. 
+            </p>
+        </statement>
+    </task>
+</exercise>
+
+<exercise>
+    <introduction>
+        <p>[LT11]  For the following non-homogeneous equations, find the form of the particular solution and then find the general solution. Do not attempt to find the undetermined coefficients.
+
+              <md>y^{\prime\prime}+6y^{\prime}+9y=(t^2+5t+4)e^{-3t}-7t\cdot\cos(2t)</md>         
+                      
+        </p>
+    </introduction>
+    
+</exercise>
+<exercise>
+    <introduction>
+        <p>
+            [LT12] Find the solution for the following initial value problem using Laplace transform
+            <md>y^{\prime\prime}+6y^{\prime}+9y=(t^2+5t+4)e^{-3t}-7\cos(2t)\quad\quad\quad y(0)=0, y'(0)=0.</md>  
+        </p>
+    </introduction>
+</exercise>
+<exercise>
+    <introduction>
+        <p>
+             Find the Laplace transform of the following functions
+            
+        </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+                [LT13] <md>f(t)=\begin{cases} \frac{1}{10}e, &amp; t\le 6,\\\frac{1}{10}e^{\frac{t}{6}} &amp; 6\le t\lt 12\pi\\ \frac{1}{10}e^{2\pi}, &amp; t\ge 12\pi \end{cases}</md>
+                The graph of the function is shown below.
+            </p>
+            <figure>
+  <caption>Graph of <m>f(t)=\begin{cases} \frac{1}{10}e, &amp; t\le 6,\\\frac{1}{10}e^{\frac{t}{6}} &amp; 6\le t\lt 12\pi\\ \frac{1}{10}e^{2\pi}, &amp; t\ge 12\pi \end{cases}</m></caption>
+  <interactive xml:id="desmos-natural-log" desmos="zaus44bhff" width="60%" aspect="2:3">
+    <shortdescription>An interactive graph of a function.</shortdescription>
+    <description>
+      <p>Interactive graph of <m>f(t)=\begin{cases} \frac{1}{10}e, &amp; t\le 6,\\\frac{1}{10}e^{\frac{t}{6}} &amp; 6\le t\lt 12\pi\\ \frac{1}{10}e^{2\pi}, &amp; t\ge 12\pi \end{cases}</m>.</p>
+    </description>
+  </interactive>
+</figure>
+        </statement>
+    </task>
+    <task>
+        <statement>
+           <p>
+            LT[14]
+           </p>
+              <md>
+                f(t)=(t^2+5)e^{7t}u_2(t)
+              </md>
+                
+         
+        </statement>
+    </task>
+
+</exercise>
+
+<exercise>
+     <p>
+           [LT15] Find the solution for the following initial value problem
+            <alert>using Laplace transforms</alert>.
+            <md>
+                y^{\prime\prime}+6y^{\prime}+5y=(t^{2}+5t+4)+\sin(5t)+\delta_{3}(t),\quad\quad y(0)=y^{\prime}(0)=0
+            </md>
+        </p>
+</exercise>
+<exercise>
+    <introduction>
+        <p>
+            [LT16] Find Laplace inverse for the following function. Use Wolfram Alpha to evaluate the convolution integral.
+                        
+                        <md>
+                            \displaystyle{\mathscr{L}^{-1}\left\{ \frac{10s}{(s^{2}+25)^{2}}\cdot\left(\frac{3}{s}+\frac{1}{s^{2}}+\frac{7}{s^{3}}\right)\right\}}
+                        </md>
+        </p>
+    </introduction>
+</exercise>
+<exercise>
+    <introduction>
+        <p>
+            [LT17] Express the solution of the differential equation as a power series, and find
+                        the first 6 terms (highest power is <m>t^{5}</m>).
+                        <md>
+                            y^{\prime\prime}+2y^{\prime}+t^{3}y=0
+                        </md>
+        </p>
+    </introduction>
+</exercise>
+<exercise>
+    <introduction>
+        <p>
+            [LT18] Use Rung-Kuta Method to find a <m>y(1)</m> taking <m>\Delta t=0.25</m> for the
+                        following differential equation.
+                        Include your spreadsheet table and a plot of the solution between 0 and 1.
+                        Find the error in the found value of <m>y(1)</m>.
+                        Notice that this is a separable equation and you can find the exact solution.
+                        The error is the absolute value between exact and approximate values of
+                        <m>y(1)</m>.
+                        <md>
+                            \frac{dy}{dt}=\frac{3t^{2}}{2y},\quad y(0)=1
+                        </md>
+        </p>
+    </introduction>
+</exercise>
+</worksheet>
