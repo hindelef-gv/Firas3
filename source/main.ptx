@@ -80,6 +80,8 @@
       <!-- Include handouts -->
     <xi:include href="./Projects/P1.ptx"/>
     <xi:include href="./Projects/P2_SIR.ptx"/>
+
+  <xi:include href="./learningtargets/Final.ptx"/>
     </chapter>
 
     <chapter xml:id="homework">
@@ -99,7 +101,6 @@
   <xi:include href="./learningtargets/LTlist.ptx"/>
   <xi:include href="./learningtargets/Chk_Pt1.ptx"/>
   <xi:include href="./learningtargets/ChkPt2.ptx"/>
-  <xi:include href="./learningtargets/Final.ptx"/>
 </chapter>
 
     </book>

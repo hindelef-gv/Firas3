@@ -521,7 +521,7 @@ assumptions.
 <exercise>
     <introduction>
         <p>
-            [LT18] Use Rung-Kuta Method to find a <m>y(1)</m> taking <m>\Delta t=0.25</m> for the
+            [LT18] Use Rung-Kuta Method to find a <m>y(1)</m> taking <m>\Delta t=0.125</m> for the
                         following differential equation.
                         Include your spreadsheet table and a plot of the solution between 0 and 1.
                         Find the error in the found value of <m>y(1)</m>.
