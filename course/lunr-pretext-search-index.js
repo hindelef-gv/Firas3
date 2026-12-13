@@ -1621,6 +1621,159 @@ var ptx_lunr_docs = [
   "body": "  One of the basic assumptions of the SIR model is that individuals who recover from the disease never get it again. However, diseases continually evolve, and new strains can emerge that can infect those who have recovered from the previous strain. In this project, we modify the SIR model so that recovered become susceptible again in a linear rate. We obtain the system of equations      Show that is a constant function of for this model.      Derive a system in the two dependent variables and using the fact that initially.      What are the equilibrium points for this model of the two variables and ? (Hint: Both and are nonnegative, and for all .)      Fix and . Assume that . Create tables using Euler's method for system with , run your table down until you see something interesting!   Write a conclusion statement.  Include in your write up the graphs of vs , vs , and vs .  Your Spreadsheet Headers should be                    where and .     "
 },
 {
+  "id": "final",
+  "level": "1",
+  "url": "final.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Checkpoint",
+  "body": " Final Checkpoint   Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use WolfRamAlpha for calculating eigenvalues and eigenvectors, evaluating integrals, solving system of linear equations, and solving differential equations, performing partial fraction decomposition. You may not use AI to solve any of the problems in their entirety. You may not use any other people for help    [LT1] Slope fields analysis  [LT2] Applications of differential equations  [LT3] Separable equations  [LT4] Integrating factor  [LT5] Exact Equations  [LT6] Euler's method  [LT7] Modeling first order systems.  [LT8] Phase portrait for linear systems with real eigenvalues.  [LT9] Phase portrait for linear systems with complex eigenvalues.  [LT10] Second order homogeneous differential equations  [LT11] Second order non homogeneous differential equations  [LT12] Solving IVP with the Laplace transform.  [LT13] Laplace transform of discontinuities functions.  [LT14] Laplace transforms for sin\\cos functions.  [LT15] Using Shifting Theorems.  [LT16] Laplace transform for delta function.  [LT17] Series Solution.  [LT18] The Runge-Kutta Method.  [LT1]   [LT1] Consider the population model where is the population at time .     For which values of is the population in equilibrium?      For which values of is the population increasing and decreasing? Explain your answer in one sentence.      For which values of is the population graph concave upwards and downwards? Explain your answer in one sentence. Show your second derivative analysis.      Sketch the rate vs solution curve, showing the equilibrium solutions and values where inflection points can occur. Roughly sketch a possible graph of a solution where is in each region of you specified in the previous parts .    [LT2]   [LT2] A 1500 gallon tank initially contains 600 gallons of water with 5 lbs of salt dissolved in it. Water enters the tank at a rate of 9 gal\/hr and the water entering the tank has a salt concentration of lbs\/gal. If a well mixed solution leaves the tank at a rate of 6 gal\/hr, how much salt is in the tank when it overflows?    Hint: See page 32 in your textbook.   [LT3]   [LT3] Solve the initial value problem. , and .   [LT4]   [LT4] Solve the initial value problem. , and .   [LT5]   [LT5] Solve the initial value problem. and    [LT6]   [LT7] The spread of the disease gonorrhea in a sexually active heterosexual population has been modeled with a nonlinear system of differential equations. Consider a population consisting of 3000 females and 1000 males, and let and denote the number of infected females and males, respectively, at time , which is measured in days. Let us make the following assumptions regarding the rates of change of these two quantities.    In the absence of infected males (i.e. ), the number of infected females decays exponentially with parameter (i.e. cure rate ) . In the presence of infected males (i.e. ), the rate of change of the number of infected females increases by an amount directly proportional to the product of the number of infected males and the number of uninfected females. The corresponding constant of proportionality is given by .    In the absence of infected females (i.e. ), the number of infected males decays exponentially with parameter (i.e. cure rate ) . In the presence of infected females (i.e. ),, the rate of change of the number of infected males increases by an amount directly proportional to the product of the number of infected females and the number of uninfected males. The corresponding constant of proportionality is given by .       Set up a system of nonlinear differential equations based upon the preceding assumptions.      [LT6] Assume there are currently 200 infected females and 100 infected males in the population. Use Euler's method with a step size of to estimate, to the nearest tenth of a person, the numbers of infected females and males after 10 days. Attach a copy of your spread sheet including a graph of the solution.      Compute the equilibrium values of the system.      Assuming there are currently 200 infected females and 100 infected males in the population, what is likely to happen to the number of infected females and males as time goes on, i.e. as ? Support your answer with a graph.    [LT8]   [LT8] Consider the linear system where and where is some two by two matrix having eigenvectors and . The figure below illustrates the eigenvectors, and . Superimposed on this graph are phase portraits starting from two initial values, and .          \\vec{v_1}       \\vec{v_2}         \\vec{Y_1}    \\vec{Y_2}           The graph shows the eigenvectors and and the phase portraits starting from the initial values and .\"      Suppose you are told that the eigenvalues of are given by and . Determine which eigenvalue corresponds to which eigenvector. Briefly explain your reasoning.      Write down the general solution of the system.      Determine the formulas for the solution functions and when the initial value is given by .       On the graph, sketch the phase portrait starting from the initial value . Your curve should accurately convey the long-term behavior of the solution.       [LT9] For the system      Find the eigenvalues of and their corresponding eigenvectors.      Expand the general solution in the form       Find the solution with initial condition       Plot the phase portrait vs and also plot and . Classify the type of the solution.       [LT10] Find the general solution for the following homogeneous equations.      , and .       , and .       , and .       [LT11] For the following non-homogeneous equations, find the form of the particular solution and then find the general solution. Do not attempt to find the undetermined coefficients.       [LT12] Find the solution for the following initial value problem using Laplace transform       Find the Laplace transform of the following functions     [LT13] The graph of the function is shown below.   Graph of        LT[14]       [LT15] Find the solution for the following initial value problem using Laplace transforms .      [LT16] Find Laplace inverse for the following function. Use Wolfram Alpha to evaluate the convolution integral.       [LT17] Express the solution of the differential equation as a power series, and find the first 6 terms (highest power is ).       [LT18] Use Rung-Kuta Method to find a taking for the following differential equation. Include your spreadsheet table and a plot of the solution between 0 and 1. Find the error in the found value of . Notice that this is a separable equation and you can find the exact solution. The error is the absolute value between exact and approximate values of .     "
+},
+{
+  "id": "final-4",
+  "level": "2",
+  "url": "final.html#final-4",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  [LT1] Consider the population model where is the population at time .     For which values of is the population in equilibrium?      For which values of is the population increasing and decreasing? Explain your answer in one sentence.      For which values of is the population graph concave upwards and downwards? Explain your answer in one sentence. Show your second derivative analysis.      Sketch the rate vs solution curve, showing the equilibrium solutions and values where inflection points can occur. Roughly sketch a possible graph of a solution where is in each region of you specified in the previous parts .    "
+},
+{
+  "id": "final-5",
+  "level": "2",
+  "url": "final.html#final-5",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  [LT2] A 1500 gallon tank initially contains 600 gallons of water with 5 lbs of salt dissolved in it. Water enters the tank at a rate of 9 gal\/hr and the water entering the tank has a salt concentration of lbs\/gal. If a well mixed solution leaves the tank at a rate of 6 gal\/hr, how much salt is in the tank when it overflows?    Hint: See page 32 in your textbook.   "
+},
+{
+  "id": "final-6",
+  "level": "2",
+  "url": "final.html#final-6",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  [LT3] Solve the initial value problem. , and .   "
+},
+{
+  "id": "final-7",
+  "level": "2",
+  "url": "final.html#final-7",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  [LT4] Solve the initial value problem. , and .   "
+},
+{
+  "id": "final-8",
+  "level": "2",
+  "url": "final.html#final-8",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  [LT5] Solve the initial value problem. and    "
+},
+{
+  "id": "final-9",
+  "level": "2",
+  "url": "final.html#final-9",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  [LT7] The spread of the disease gonorrhea in a sexually active heterosexual population has been modeled with a nonlinear system of differential equations. Consider a population consisting of 3000 females and 1000 males, and let and denote the number of infected females and males, respectively, at time , which is measured in days. Let us make the following assumptions regarding the rates of change of these two quantities.    In the absence of infected males (i.e. ), the number of infected females decays exponentially with parameter (i.e. cure rate ) . In the presence of infected males (i.e. ), the rate of change of the number of infected females increases by an amount directly proportional to the product of the number of infected males and the number of uninfected females. The corresponding constant of proportionality is given by .    In the absence of infected females (i.e. ), the number of infected males decays exponentially with parameter (i.e. cure rate ) . In the presence of infected females (i.e. ),, the rate of change of the number of infected males increases by an amount directly proportional to the product of the number of infected females and the number of uninfected males. The corresponding constant of proportionality is given by .       Set up a system of nonlinear differential equations based upon the preceding assumptions.      [LT6] Assume there are currently 200 infected females and 100 infected males in the population. Use Euler's method with a step size of to estimate, to the nearest tenth of a person, the numbers of infected females and males after 10 days. Attach a copy of your spread sheet including a graph of the solution.      Compute the equilibrium values of the system.      Assuming there are currently 200 infected females and 100 infected males in the population, what is likely to happen to the number of infected females and males as time goes on, i.e. as ? Support your answer with a graph.    "
+},
+{
+  "id": "final-10",
+  "level": "2",
+  "url": "final.html#final-10",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  [LT8] Consider the linear system where and where is some two by two matrix having eigenvectors and . The figure below illustrates the eigenvectors, and . Superimposed on this graph are phase portraits starting from two initial values, and .          \\vec{v_1}       \\vec{v_2}         \\vec{Y_1}    \\vec{Y_2}           The graph shows the eigenvectors and and the phase portraits starting from the initial values and .\"      Suppose you are told that the eigenvalues of are given by and . Determine which eigenvalue corresponds to which eigenvector. Briefly explain your reasoning.      Write down the general solution of the system.      Determine the formulas for the solution functions and when the initial value is given by .       On the graph, sketch the phase portrait starting from the initial value . Your curve should accurately convey the long-term behavior of the solution.    "
+},
+{
+  "id": "final-11",
+  "level": "2",
+  "url": "final.html#final-11",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  [LT9] For the system      Find the eigenvalues of and their corresponding eigenvectors.      Expand the general solution in the form       Find the solution with initial condition       Plot the phase portrait vs and also plot and . Classify the type of the solution.    "
+},
+{
+  "id": "final-12",
+  "level": "2",
+  "url": "final.html#final-12",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  [LT10] Find the general solution for the following homogeneous equations.      , and .       , and .       , and .    "
+},
+{
+  "id": "final-13",
+  "level": "2",
+  "url": "final.html#final-13",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "  [LT11] For the following non-homogeneous equations, find the form of the particular solution and then find the general solution. Do not attempt to find the undetermined coefficients.    "
+},
+{
+  "id": "final-14",
+  "level": "2",
+  "url": "final.html#final-14",
+  "type": "Worksheet Exercise",
+  "number": "11",
+  "title": "",
+  "body": "  [LT12] Find the solution for the following initial value problem using Laplace transform    "
+},
+{
+  "id": "final-15",
+  "level": "2",
+  "url": "final.html#final-15",
+  "type": "Worksheet Exercise",
+  "number": "12",
+  "title": "",
+  "body": "  Find the Laplace transform of the following functions     [LT13] The graph of the function is shown below.   Graph of        LT[14]     "
+},
+{
+  "id": "final-16",
+  "level": "2",
+  "url": "final.html#final-16",
+  "type": "Worksheet Exercise",
+  "number": "13",
+  "title": "",
+  "body": " [LT15] Find the solution for the following initial value problem using Laplace transforms .   "
+},
+{
+  "id": "final-17",
+  "level": "2",
+  "url": "final.html#final-17",
+  "type": "Worksheet Exercise",
+  "number": "14",
+  "title": "",
+  "body": "  [LT16] Find Laplace inverse for the following function. Use Wolfram Alpha to evaluate the convolution integral.    "
+},
+{
+  "id": "final-18",
+  "level": "2",
+  "url": "final.html#final-18",
+  "type": "Worksheet Exercise",
+  "number": "15",
+  "title": "",
+  "body": "  [LT17] Express the solution of the differential equation as a power series, and find the first 6 terms (highest power is ).    "
+},
+{
+  "id": "final-19",
+  "level": "2",
+  "url": "final.html#final-19",
+  "type": "Worksheet Exercise",
+  "number": "16",
+  "title": "",
+  "body": "  [LT18] Use Rung-Kuta Method to find a taking for the following differential equation. Include your spreadsheet table and a plot of the solution between 0 and 1. Find the error in the found value of . Notice that this is a separable equation and you can find the exact solution. The error is the absolute value between exact and approximate values of .    "
+},
+{
   "id": "homework-2",
   "level": "1",
   "url": "homework-2.html",
