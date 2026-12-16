@@ -30,15 +30,21 @@
                 <li>
                   [LT15] Using Shifting Theorems.
                 </li>
+            
                 <li>
                   [LT16] Laplace transform for delta function.
                 </li>
                 <li>
-                  [LT17] Series Solution.
+                    <p>
+                        [LT17] Convolution Theorem.
+                    </p>
+                </li>
+                <li>
+                  [LT18] Series Solution.
                   
                 </li>
 <li>
-  [LT18] The Runge-Kutta Method.
+  [LT19] The Runge-Kutta Method.
 </li>
               
   </ul>
@@ -444,7 +450,7 @@ assumptions.
 <exercise>
     <introduction>
         <p>
-            [LT12] Find the solution for the following initial value problem using Laplace transform
+            [LT12, 14] Find the solution for the following initial value problem using Laplace transform
             <md>y^{\prime\prime}+6y^{\prime}+9y=(t^2+5t+4)e^{-3t}-7\cos(2t)\quad\quad\quad y(0)=0, y'(0)=0.</md>  
         </p>
     </introduction>
@@ -476,7 +482,7 @@ assumptions.
     <task>
         <statement>
            <p>
-            LT[14]
+            LT[15]
            </p>
               <md>
                 f(t)=(t^2+5)e^{7t}u_2(t)
@@ -490,7 +496,7 @@ assumptions.
 
 <exercise>
      <p>
-           [LT15] Find the solution for the following initial value problem
+           [LT16] Find the solution for the following initial value problem
             <alert>using Laplace transforms</alert>.
             <md>
                 y^{\prime\prime}+6y^{\prime}+5y=(t^{2}+5t+4)+\sin(5t)+\delta_{3}(t),\quad\quad y(0)=y^{\prime}(0)=0
@@ -500,7 +506,7 @@ assumptions.
 <exercise>
     <introduction>
         <p>
-            [LT16] Find Laplace inverse for the following function. Use Wolfram Alpha to evaluate the convolution integral.
+            [LT17] Find Laplace inverse for the following function. Use Wolfram Alpha to evaluate the convolution integral.
                         
                         <md>
                             \displaystyle{\mathscr{L}^{-1}\left\{ \frac{10s}{(s^{2}+25)^{2}}\cdot\left(\frac{3}{s}+\frac{1}{s^{2}}+\frac{7}{s^{3}}\right)\right\}}
@@ -511,7 +517,7 @@ assumptions.
 <exercise>
     <introduction>
         <p>
-            [LT17] Express the solution of the differential equation as a power series, and find
+            [LT18] Express the solution of the differential equation as a power series, and find
                         the first 6 terms (highest power is <m>t^{5}</m>).
                         <md>
                             y^{\prime\prime}+2y^{\prime}+t^{3}y=0
@@ -522,7 +528,7 @@ assumptions.
 <exercise>
     <introduction>
         <p>
-            [LT18] Use Rung-Kuta Method to find a <m>y(1)</m> taking <m>\Delta t=0.125</m> for the
+            [LT19] Use Rung-Kuta Method to find a <m>y(1)</m> taking <m>\Delta t=0.125</m> for the
                         following differential equation.
                         Include your spreadsheet table and a plot of the solution between 0 and 1.
                         Find the error in the found value of <m>y(1)</m>.
